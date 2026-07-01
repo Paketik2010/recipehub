@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Рецепт — RecipeHub</title>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body class="recipe-page">
+  <div class="bg-shape content-bg-a"></div>
+  <div class="bg-shape content-bg-b"></div>
+  <div class="bg-shape content-bg-c"></div>
+
+  <header class="topbar">
+    <a class="brand" href="./index.html" aria-label="RecipeHub"><img src="./assets/logo.png" alt="RecipeHub" /></a>
+    <nav class="nav" aria-label="Главная навигация">
+      <a href="./index.html">Главная</a>
+      <a class="active" href="./search.html">Поиск</a>
+      <a href="./collections.html">Коллекции</a>
+      <a href="./chefs.html">Шеф-повара</a>
+      <a href="./blog.html">Блог</a>
+    </nav>
+    <div class="top-actions">
+      <a class="login" href="#">Войти</a>
+      <button class="profile" type="button" aria-label="Профиль"><img src="./assets/profile-icon.png" alt="" /></button>
+    </div>
+  </header>
+
+  <main class="content-shell">
+    <section class="recipe-hero-detail page-hero">
+      <div>
+        <span class="kicker">Рецепт дня</span>
+        <h1>Как собрать ужин из того, что есть дома</h1>
+        <p>Подберите ужин по тому, что уже есть на кухне. Простые сочетания, короткие шаги и понятная подача без перегруза.</p>
+        <div class="rating-line"><span>★ ★ ★ ★ ★</span><strong>4.8</strong><span>126 оценок</span></div>
+        <div class="recipe-hero-actions"><a class="button primary" href="#steps">Готовить</a><a class="button ghost" href="#message-author">Написать автору</a></div>
+        <div class="tag-row"><span>30 мин</span><span>ужин</span><span>подборка</span><span>4 порции</span></div>
+      </div>
+      <div class="content-hero-media">
+        <img src="./assets/content_ascii/recipe_img_01.png" alt="Рецепт дня" />
+        <a class="hero-author-badge hero-author-badge--recipe" href="./author.html">
+          <div><span>Автор</span><strong>Анна Морозова</strong><em>Простые рецепты для дома и ужинов без спешки.</em></div>
+          <img src="./assets/content_ascii/article_img_01.png" alt="Анна Морозова" />
+        </a>
+      </div>
+    </section>
+
+    <section class="recipe-layout">
+      <article class="recipe-detail-card">
+        <h2>Ингредиенты</h2>
+        <p>Без лишнего, только то, что реально нужно на кухне.</p>
+        <ul class="bullet-list">
+          <li>Паста — 240 г, томаты — 3 шт., чеснок — 2 зубчика</li>
+          <li>Оливковое масло, сливочное масло, базилик</li>
+          <li>Соль, перец, пармезан, немного воды от пасты</li>
+          <li>Чили, орегано, капля лимонного сока</li>
+          <li>Подача: свежий базилик и тёртый сыр</li>
+        </ul>
+      </article>
+      <article class="recipe-detail-card" id="steps">
+        <h2>Шаги</h2>
+        <p>Четыре шага до ужина без лишней суеты.</p>
+        <ol class="step-list">
+          <li>Подготовить базу и быстро обжарить чеснок</li>
+          <li>Добавить томаты и выпарить лишнюю влагу</li>
+          <li>Смешать с пастой и добавить немного воды</li>
+          <li>Подать с базиликом и сыром</li>
+          <li>Финальная подача занимает меньше минуты</li>
+        </ol>
+      </article>
+    </section>
+
+    <section class="recipe-score-card card-border">
+      <div>
+        <h2>Оценка рецепта</h2>
+        <p>Ставьте звёзды и оставляйте короткий отзыв, если рецепт пригодился.</p>
+        <div class="score-stars"><span>★ ★ ★ ★ ★</span><strong>4.8</strong><em>126 оценок</em></div>
+      </div>
+      <a class="button primary" href="#message-author">Написать отзыв</a>
+    </section>
+
+    <section class="similar-section">
+      <h2>Ещё похожие</h2>
+      <p>Подборка похожих рецептов на обед, ужин и спокойный вечер.</p>
+      <div class="compact-recipes">
+      <article class="compact-recipe-card" data-card-link="./recipe.html">
+        <img src="./assets/content_ascii/recipe_img_02.png" alt="Завтраки" />
+        <h3>Завтраки</h3>
+        <p>Быстрые блюда на утро и идеи на неделю.</p>
+        <div class="chips"><span>30 мин</span><span>легко</span></div>
+        <button class="favorite-btn" type="button" aria-label="Добавить в избранное" aria-pressed="false"><span class="heart-outline">♡</span><span class="heart-filled">♥</span></button>
+      </article>
+      <article class="compact-recipe-card" data-card-link="./recipe.html">
+        <img src="./assets/content_ascii/recipe_img_03.png" alt="Лёгкие салаты" />
+        <h3>Лёгкие салаты</h3>
+        <p>Низкокалорийные варианты без сложных ингредиентов.</p>
+        <div class="chips"><span>обед</span><span>ПП</span></div>
+        <button class="favorite-btn" type="button" aria-label="Добавить в избранное" aria-pressed="false"><span class="heart-outline">♡</span><span class="heart-filled">♥</span></button>
+      </article>
+      <article class="compact-recipe-card" data-card-link="./recipe.html">
+        <img src="./assets/content_ascii/recipe_img_04.png" alt="Супы" />
+        <h3>Супы</h3>
+        <p>Домашние супы и блюда для холодного дня.</p>
+        <div class="chips"><span>суп</span><span>лёгкое</span></div>
+        <button class="favorite-btn" type="button" aria-label="Добавить в избранное" aria-pressed="false"><span class="heart-outline">♡</span><span class="heart-filled">♥</span></button>
+      </article>
+      </div>
+    </section>
+
+    <form class="feedback-card card-border" id="message-author" data-feedback-form="recipe">
+      <input type="hidden" name="page_type" value="recipe" />
+      <input type="hidden" name="rating" value="5" />
+      <div class="feedback-head">
+        <div>
+          <h2>Написать автору</h2>
+          <p>Если нужна подсказка по шагам или хотите уточнить рецепт, отправьте сообщение.</p>
+        </div>
+        <div class="feedback-stars" aria-label="Оценка">
+          <button type="button" data-rate="1">★</button>
+          <button type="button" data-rate="2">★</button>
+          <button type="button" data-rate="3">★</button>
+          <button type="button" data-rate="4">★</button>
+          <button type="button" data-rate="5">★</button>
+        </div>
+      </div>
+      <div class="feedback-grid">
+        <input class="feedback-field" type="text" name="name" placeholder="Ваше имя" />
+        <input class="feedback-field" type="email" name="email" placeholder="E-mail" />
+        <input class="feedback-field feedback-topic" type="text" name="subject" placeholder="Тема письма" />
+        <textarea class="feedback-field feedback-textarea" name="message" placeholder="Коротко напишите вопрос или комментарий"></textarea>
+      </div>
+      <div class="feedback-bottom">
+        <button class="button primary" type="submit">Отправить письмо</button>
+        <span>Ответ обычно приходит в течение дня.</span>
+      </div>
+      <div class="feedback-result" aria-live="polite"></div>
+    </form>
+  </main>
+
+  <footer class="footer recipe-footer">
+    <div class="footer-inner">
+      <strong>RecipeHub</strong>
+      <nav aria-label="Нижняя навигация">
+        <a href="./index.html">Главная</a> · <a href="./search.html">Поиск</a> · <a href="./collections.html">Коллекции</a> · <a href="./chefs.html">Шеф-повара</a> · <a href="./blog.html">Блог</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="./js/app.js"></script>
+</body>
+</html>

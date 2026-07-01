@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Профиль — RecipeHub</title>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body class="profile-page">
+  <div class="bg-shape content-bg-a"></div>
+  <header class="topbar">
+    <a class="brand" href="./index.html" aria-label="RecipeHub"><img src="./assets/logo.png" alt="RecipeHub" /></a>
+    <nav class="nav" aria-label="Главная навигация">
+      <a href="./index.html">Главная</a>
+      <a href="./search.html">Поиск</a>
+      <a href="./collections.html">Коллекции</a>
+      <a href="./chefs.html">Шеф-повара</a>
+      <a href="./blog.html">Блог</a>
+    </nav>
+    <div class="top-actions">
+      <a class="login" href="#">Войти</a>
+      <button class="profile" type="button" aria-label="Профиль"><img src="./assets/profile-icon.png" alt="" /></button>
+    </div>
+  </header>
+
+  <main class="profile-shell">
+    <section class="profile-hero-card">
+      <div>
+        <div class="profile-info">
+          <img src="./assets/content_ascii/article_img_01.png" alt="Алексей" />
+          <div>
+            <h1 data-profile-name>Алексей</h1>
+            <p><span data-profile-email>user@mail.ru</span><br />Избранные рецепты и статьи</p>
+          </div>
+        </div>
+        <div class="profile-stats">
+          <div><strong>0 рецептов</strong></div>
+          <div><strong>0 статей</strong></div>
+        </div>
+      </div>
+      <img src="./assets/hero.jpg" alt="Кухня с планшетом" />
+    </section>
+<section class="profile-block">
+      <h2>Избранные рецепты</h2>
+      <div class="profile-strip" data-favorite-recipes>
+        <a class="profile-strip-card" href="./recipe.html"><img src="./assets/pasta.png" alt="Паста" /></a>
+        <a class="profile-strip-card" href="./recipe.html"><img src="./assets/content_ascii/article_img_02.png" alt="Боул" /></a>
+        <a class="profile-strip-card" href="./recipe.html"><img src="./assets/article-products.png" alt="Салат" /></a>
+      </div>
+    </section>
+
+    <section class="profile-block">
+      <h2>Избранные статьи</h2>
+      <div class="profile-strip" data-favorite-posts>
+        <a class="profile-strip-card" href="./author.html">
+          <img src="./assets/hero.jpg" alt="Планшет с рецептом" />
+          <img class="profile-author-avatar" src="./assets/chefs/v254_1817.png" alt="Анна Морозова" />
+        </a>
+        <a class="profile-strip-card" href="./author.html">
+          <img src="./assets/article-products.png" alt="Боул с овощами" />
+          <img class="profile-author-avatar" src="./assets/chefs/v254_1825.png" alt="Мария Лаврова" />
+        </a>
+        <a class="profile-strip-card" href="./author.html">
+          <img src="./assets/content_ascii/article_img_02.png" alt="Лёгкое блюдо" />
+          <img class="profile-author-avatar" src="./assets/chefs/v254_1833.png" alt="Елена Соколова" />
+        </a>
+      </div>
+    </section>
+
+    <p class="profile-note">Избранные рецепты и статьи сохраняются в личном кабинете.</p>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <strong>RecipeHub</strong>
+      <nav aria-label="Нижняя навигация">
+        <a href="./index.html">Главная</a> · <a href="./search.html">Поиск</a> · <a href="./collections.html">Коллекции</a> · <a href="./chefs.html">Шеф-повара</a> · <a href="./blog.html">Блог</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="./js/app.js"></script>
+</body>
+</html>

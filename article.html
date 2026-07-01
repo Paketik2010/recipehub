@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Статья — RecipeHub</title>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body class="article-page">
+  <div class="bg-shape content-bg-a"></div>
+  <div class="bg-shape content-bg-b"></div>
+  <div class="bg-shape content-bg-c"></div>
+
+  <header class="topbar">
+    <a class="brand" href="./index.html" aria-label="RecipeHub"><img src="./assets/logo.png" alt="RecipeHub" /></a>
+    <nav class="nav" aria-label="Главная навигация">
+      <a href="./index.html">Главная</a>
+      <a href="./search.html">Поиск</a>
+      <a href="./collections.html">Коллекции</a>
+      <a href="./chefs.html">Шеф-повара</a>
+      <a class="active" href="./blog.html">Блог</a>
+    </nav>
+    <div class="top-actions">
+      <a class="login" href="#">Войти</a>
+      <button class="profile" type="button" aria-label="Профиль"><img src="./assets/profile-icon.png" alt="" /></button>
+    </div>
+  </header>
+
+  <main class="content-shell">
+    <section class="article-hero page-hero">
+      <div>
+        <span class="kicker">Материал автора</span>
+        <h1>Как собрать ужин<br />из того, что есть дома</h1>
+        <p>Иногда ужин нужен не «по рецепту», а «по ситуации»: открыть холодильник, посмотреть, что есть, и собрать что-то простое, вкусное и аккуратное.</p>
+        <div class="rating-line"><span>★ ★ ★ ★ ★</span><strong>4.9</strong><span>204 оценки</span></div>
+        <div class="article-actions">
+          <a class="button primary" href="#article-text">Читать статью</a>
+          <a class="button ghost" href="#message-author">Написать автору</a>
+        </div>
+        <div class="tag-row"><span>ужин</span><span>быстро</span><span>домашнее</span><span>без суеты</span></div>
+      </div>
+      <div class="content-hero-media">
+        <img src="./assets/content_ascii/article_img_02.png" alt="Ингредиенты для ужина" />
+        <a class="hero-author-badge hero-author-badge--article-ref hero-author-badge--recipe" href="./author.html">
+          <div><span>Автор</span><strong>Анна Морозова</strong><em>Простые рецепты для дома и ужинов без спешки.</em></div>
+          <img src="./assets/content_ascii/article_img_01.png" alt="Анна Морозова" />
+        </a>
+      </div>
+    </section>
+
+    <section class="article-layout" id="article-text">
+      <article class="article-text">
+        <h2>Текст статьи</h2>
+        <p class="lead">Ниже идёт сам материал: обычные абзацы, чтобы страница читалась как нормальная авторская статья.</p>
+        <p>Когда вечером не хочется ничего сложного, лучший сценарий — не искать идеальный рецепт, а собрать ужин из того, что уже есть дома. Сначала стоит выбрать основу: пасту, рис, картофель, крупу или что-то из готовых продуктов, которые можно быстро довести до нужного вкуса.</p>
+        <p>Дальше нужен только один сильный акцент. Это может быть соус, зелень, немного сыра, обжаренные овощи или что-то хрустящее сверху. Один такой элемент помогает блюду выглядеть собранным и свежим, даже если в основе у него самая простая домашняя еда.</p>
+        <p>Авторская логика здесь очень простая: не перегружать тарелку и не раздувать ужин до большого проекта. Если блюдо можно приготовить быстро, аккуратно и без лишних покупок, значит вечер уже стал легче.</p>
+        <div class="quote-box"><h3>Главная мысль статьи</h3><p>Хороший ужин не обязательно должен быть сложным. Важно, чтобы он был понятным, вкусным и не забирал весь вечер.</p></div>
+      </article>
+    </section>
+
+    <form class="feedback-card card-border" id="message-author" data-feedback-form="article">
+      <input type="hidden" name="page_type" value="article" />
+      <input type="hidden" name="rating" value="5" />
+      <div class="feedback-head">
+        <div>
+          <h2>Написать автору</h2>
+          <p>Если нужна подсказка по шагам или хотите уточнить рецепт, отправьте сообщение.</p>
+        </div>
+        <div class="feedback-stars" aria-label="Оценка">
+          <button type="button" data-rate="1">★</button>
+          <button type="button" data-rate="2">★</button>
+          <button type="button" data-rate="3">★</button>
+          <button type="button" data-rate="4">★</button>
+          <button type="button" data-rate="5">★</button>
+        </div>
+      </div>
+      <div class="feedback-grid">
+        <input class="feedback-field" type="text" name="name" placeholder="Ваше имя" />
+        <input class="feedback-field" type="email" name="email" placeholder="E-mail" />
+        <input class="feedback-field feedback-topic" type="text" name="subject" placeholder="Тема письма" />
+        <textarea class="feedback-field feedback-textarea" name="message" placeholder="Коротко напишите вопрос или комментарий"></textarea>
+      </div>
+      <div class="feedback-bottom">
+        <button class="button primary" type="submit">Отправить письмо</button>
+        <span>Ответ обычно приходит в течение дня.</span>
+      </div>
+      <div class="feedback-result" aria-live="polite"></div>
+    </form>
+  </main>
+
+  <footer class="footer article-footer">
+    <div class="footer-inner">
+      <strong>RecipeHub</strong>
+      <nav aria-label="Нижняя навигация">
+        <a href="./index.html">Главная</a> · <a href="./search.html">Поиск</a> · <a href="./collections.html">Коллекции</a> · <a href="./chefs.html">Шеф-повара</a> · <a href="./blog.html">Блог</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="./js/app.js"></script>
+</body>
+</html>

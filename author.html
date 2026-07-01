@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Анна Морозова — RecipeHub</title>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body class="author-page">
+  <div class="bg-shape content-bg-a"></div>
+  <div class="bg-shape content-bg-b"></div>
+  <div class="bg-shape content-bg-c"></div>
+
+  <header class="topbar">
+    <a class="brand" href="./index.html" aria-label="RecipeHub"><img src="./assets/logo.png" alt="RecipeHub" /></a>
+    <nav class="nav" aria-label="Главная навигация">
+      <a href="./index.html">Главная</a>
+      <a href="./search.html">Поиск</a>
+      <a href="./collections.html">Коллекции</a>
+      <a class="active" href="./chefs.html">Шеф-повара</a>
+      <a href="./blog.html">Блог</a>
+    </nav>
+    <div class="top-actions">
+      <a class="login" href="#">Войти</a>
+      <button class="profile" type="button" aria-label="Профиль"><img src="./assets/profile-icon.png" alt="" /></button>
+    </div>
+  </header>
+
+  <main class="content-shell">
+    <section class="author-hero page-hero">
+      <div>
+        <span class="kicker">Автор и разбор</span>
+        <h1>Анна Морозова</h1>
+        <p>Автор простых и чётких рецептов. Пишет коротко, показывает по шагам и отвечает без лишнего шума.</p>
+        <div class="rating-line"><span>★ ★ ★ ★ ★</span><strong>4.9</strong><span>204 оценки</span></div>
+        <div class="author-actions">
+          <a class="button primary" href="#message-author">Написать</a>
+          <button class="button ghost" type="button">Оценить</button>
+        </div>
+        <div class="author-tags"><div class="tag-row"><span>завтраки</span><span>ужины</span><span>подборки</span></div></div>
+      </div>
+      <img src="./assets/content_ascii/author_img_01.png" alt="Анна Морозова" />
+    </section>
+
+    <section class="author-about">
+      <article class="about-card">
+        <h2>Коротко о себе</h2>
+        <p>Пишет рецепты так, чтобы по ним можно было готовить без лишних догадок.</p>
+        <div class="stat-list">
+          <div class="stat-box"><strong>126 рецептов</strong><span>пошаговые и короткие</span></div>
+          <div class="stat-box"><strong>4.9</strong><span>средняя оценка по отзывам</span></div>
+          <div class="stat-box"><strong>12 лет</strong><span>домашняя кухня и подача</span></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="mini-section">
+      <h2>Любимые рецепты</h2>
+      <p>Три карточки, с которых проще всего начать знакомство с автором.</p>
+      <div class="compact-recipes">
+      <article class="compact-recipe-card" data-card-link="./recipe.html">
+        <img src="./assets/content_ascii/author_img_02.png" alt="Паста с томатами и базиликом" />
+        <h3>Паста с томатами<br />и базиликом</h3>
+        <p>430 ккал · 25 минут · ужин</p>
+        <div class="chips"><span>30 мин</span><span>легко</span></div>
+        <button class="favorite-btn" type="button" aria-label="Добавить в избранное" aria-pressed="false"><span class="heart-outline">♡</span><span class="heart-filled">♥</span></button>
+      </article>
+      <article class="compact-recipe-card" data-card-link="./recipe.html">
+        <img src="./assets/content_ascii/author_img_03.png" alt="Салат с курицей и овощами" />
+        <h3>Салат с курицей<br />и овощами</h3>
+        <p>360 ккал · 30 минут · обед</p>
+        <div class="chips"><span>обед</span><span>ПП</span></div>
+        <button class="favorite-btn" type="button" aria-label="Добавить в избранное" aria-pressed="false"><span class="heart-outline">♡</span><span class="heart-filled">♥</span></button>
+      </article>
+      <article class="compact-recipe-card" data-card-link="./recipe.html">
+        <img src="./assets/content_ascii/author_img_04.png" alt="Тыквенный крем-суп" />
+        <h3>Тыквенный<br />крем-суп</h3>
+        <p>280 ккал · 35 минут · лёгкий ужин</p>
+        <div class="chips"><span>суп</span><span>лёгкое</span></div>
+        <button class="favorite-btn" type="button" aria-label="Добавить в избранное" aria-pressed="false"><span class="heart-outline">♡</span><span class="heart-filled">♥</span></button>
+      </article>
+      </div>
+    </section>
+
+    <form class="feedback-card card-border" id="message-author" data-feedback-form="author">
+      <input type="hidden" name="page_type" value="author" />
+      <input type="hidden" name="rating" value="5" />
+      <div class="feedback-head">
+        <div>
+          <h2>Написать автору</h2>
+          <p>Если нужна подсказка по шагам или хотите уточнить рецепт, отправьте сообщение.</p>
+        </div>
+        <div class="feedback-stars" aria-label="Оценка">
+          <button type="button" data-rate="1">★</button>
+          <button type="button" data-rate="2">★</button>
+          <button type="button" data-rate="3">★</button>
+          <button type="button" data-rate="4">★</button>
+          <button type="button" data-rate="5">★</button>
+        </div>
+      </div>
+      <div class="feedback-grid">
+        <input class="feedback-field" type="text" name="name" placeholder="Ваше имя" />
+        <input class="feedback-field" type="email" name="email" placeholder="E-mail" />
+        <input class="feedback-field feedback-topic" type="text" name="subject" placeholder="Тема письма" />
+        <textarea class="feedback-field feedback-textarea" name="message" placeholder="Коротко напишите вопрос или комментарий"></textarea>
+      </div>
+      <div class="feedback-bottom">
+        <button class="button primary" type="submit">Отправить письмо</button>
+        <span>Ответ обычно приходит в течение дня.</span>
+      </div>
+      <div class="feedback-result" aria-live="polite"></div>
+    </form>
+  </main>
+
+  <footer class="footer author-footer">
+    <div class="footer-inner">
+      <strong>RecipeHub</strong>
+      <nav aria-label="Нижняя навигация">
+        <a href="./index.html">Главная</a> · <a href="./search.html">Поиск</a> · <a href="./collections.html">Коллекции</a> · <a href="./chefs.html">Шеф-повара</a> · <a href="./blog.html">Блог</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="./js/app.js"></script>
+</body>
+</html>

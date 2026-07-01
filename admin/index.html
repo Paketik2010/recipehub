@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Админ-панель — RecipeHub</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="admin-page-body">
+  <main class="admin-layout">
+    <div class="admin-title-row">
+      <div>
+        <h1>Административная панель</h1>
+        <p>Вывод таблиц базы данных, добавление, изменение, удаление записей и просмотр представлений.</p>
+      </div>
+      <a class="button ghost" href="../index.html">На сайт</a>
+    </div>
+
+    <section class="admin-panel">
+      <div class="admin-toolbar">
+        <strong>Таблица:</strong>
+        <select id="tableSelect">
+          <option value="users">users</option>
+          <option value="categories">categories</option>
+          <option value="diets">diets</option>
+          <option value="chefs">chefs</option>
+          <option value="recipes">recipes</option>
+          <option value="ingredients">ingredients</option>
+          <option value="recipe_ingredients">recipe_ingredients</option>
+          <option value="recipe_diets">recipe_diets</option>
+          <option value="collections">collections</option>
+          <option value="collection_recipes">collection_recipes</option>
+          <option value="blog_posts">blog_posts</option>
+          <option value="favorites">favorites</option>
+          <option value="blog_favorites">blog_favorites</option>
+          <option value="feedback_messages">feedback_messages</option>
+        </select>
+      </div>
+      <div id="formBox"></div>
+      <div id="tableBox"></div>
+    </section>
+
+    <section class="admin-panel">
+      <div class="admin-toolbar">
+        <strong>Представление:</strong>
+        <select id="viewSelect">
+          <option value="view_recipes_by_category">view_recipes_by_category</option>
+          <option value="view_low_calorie_recipes">view_low_calorie_recipes</option>
+          <option value="view_fast_recipes">view_fast_recipes</option>
+          <option value="view_chicken_recipes">view_chicken_recipes</option>
+          <option value="view_diet_recipes">view_diet_recipes</option>
+        </select>
+      </div>
+      <p class="api-note">Представления выводятся только для просмотра.</p>
+      <div id="viewBox"></div>
+    </section>
+  </main>
+  <script src="../js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Шеф-повара — RecipeHub</title>
+<link href="./css/style.css" rel="stylesheet"/>
+</head>
+<body class="chefs-page">
+<div class="bg-shape chefs-bg-a"></div>
+<div class="bg-shape chefs-bg-b"></div>
+<div class="bg-shape chefs-bg-c"></div>
+<div class="bg-shape chefs-bg-d"></div>
+<header class="topbar">
+<a aria-label="RecipeHub" class="brand" href="./index.html">
+<img alt="RecipeHub" src="./assets/logo.png"/>
+</a>
+<nav aria-label="Главная навигация" class="nav">
+<a href="./index.html">Главная</a>
+<a href="./search.html">Поиск</a>
+<a href="./collections.html">Коллекции</a>
+<a class="active" href="./chefs.html">Шеф-повара</a>
+<a href="./blog.html">Блог</a>
+</nav>
+<div class="top-actions">
+<a class="login" href="#">Войти</a>
+<button aria-label="Профиль" class="profile" type="button">
+<img alt="" src="./assets/profile-icon.png"/>
+</button>
+</div>
+</header>
+<main class="chefs-shell">
+<form aria-label="Поиск по авторам" class="chefs-search card-border">
+<label aria-label="Поисковая строка" class="chefs-search-input">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M10.8 4.8a6 6 0 1 1 0 12 6 6 0 0 1 0-12Zm0 1.7a4.3 4.3 0 1 0 0 8.6 4.3 4.3 0 0 0 0-8.6Zm4.65 8.05 3.75 3.75-1.2 1.2-3.75-3.75 1.2-1.2Z"></path></svg>
+<input placeholder="найдите своего автора..." type="search"/>
+</label>
+<button type="submit">Найти</button>
+</form>
+<section aria-label="Список шеф-поваров" class="chefs-grid" data-chefs-list=""><div class="search-empty card-border">Загрузка шеф-поваров из базы данных...</div></section>
+</main>
+<footer class="footer chefs-footer">
+<div class="footer-inner">
+<strong>RecipeHub</strong>
+<nav aria-label="Нижняя навигация">
+<a href="./index.html">Главная</a> · <a href="./search.html">Поиск</a> · <a href="./collections.html">Коллекции</a> · <a href="./blog.html">Блог</a>
+</nav>
+</div>
+</footer>
+<script src="./js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Блог — RecipeHub</title>
+<link href="./css/style.css" rel="stylesheet"/>
+</head>
+<body class="blog-page">
+<div class="bg-shape content-bg-a"></div>
+<div class="bg-shape content-bg-b"></div>
+<div class="bg-shape content-bg-c"></div>
+<header class="topbar">
+<a aria-label="RecipeHub" class="brand" href="./index.html"><img alt="RecipeHub" src="./assets/logo.png"/></a>
+<nav aria-label="Главная навигация" class="nav">
+<a href="./index.html">Главная</a>
+<a href="./search.html">Поиск</a>
+<a href="./collections.html">Коллекции</a>
+<a href="./chefs.html">Шеф-повара</a>
+<a class="active" href="./blog.html">Блог</a>
+</nav>
+<div class="top-actions">
+<a class="login" href="#">Войти</a>
+<button aria-label="Профиль" class="profile" type="button"><img alt="" src="./assets/profile-icon.png"/></button>
+</div>
+</header>
+<main class="content-shell">
+<section class="blog-hero page-hero">
+<div>
+<span class="kicker">Советы редакции</span>
+<h1>Подборки, советы и готовые идеи</h1>
+<p>Для будней, праздников и быстрых решений.</p>
+<strong>Найдется все!</strong>
+</div>
+<img alt="Подборка еды" src="./assets/content_ascii/blog_img_12.png"/>
+</section>
+<form aria-label="Поиск по блогу" class="blog-search">
+<span>напишите тему блога...</span>
+<button type="submit">Найти</button>
+</form>
+<section aria-label="Статьи блога" class="blog-grid" data-blog-list=""><div class="search-empty card-border">Загрузка статей из базы данных...</div></section>
+</main>
+<footer class="footer blog-footer">
+<div class="footer-inner">
+<strong>RecipeHub</strong>
+<nav aria-label="Нижняя навигация">
+<a href="./index.html">Главная</a> · <a href="./search.html">Поиск</a> · <a href="./collections.html">Коллекции</a> · <a href="./chefs.html">Шеф-повара</a> · <a href="./blog.html">Блог</a>
+</nav>
+</div>
+</footer>
+<script src="./js/app.js"></script>
+</body>
+</html>
